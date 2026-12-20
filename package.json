@@ -1,0 +1,58 @@
+{
+  "name": "rn-propy-icons",
+  "version": "0.1.0",
+  "description": "Reusable <Icon/> for React Native: pass an imported .svg component, a raw SVG string or a bundled icon name.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean --external react-native --external react-native-svg",
+    "prepublishOnly": "npm run build"
+  },
+  "license": "MIT",
+  "author": "MujtabaBhatti09",
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.70",
+    "react-native-svg": ">=13"
+  },
+  "devDependencies": {
+    "react-native-svg": "^15.0.0",
+    "react": "19.2.3",
+    "react-native": "0.87.1",
+    "@types/react": "^19.2.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.6.3"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "keywords": [
+    "react-native",
+    "svg",
+    "icon",
+    "react-native-svg",
+    "svg-transformer",
+    "icons"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MujtabaBhatti09/rn-propy-icons.git"
+  },
+  "homepage": "https://github.com/MujtabaBhatti09/rn-propy-icons#readme",
+  "engines": {
+    "node": ">= 18"
+  },
+  "bugs": {
+    "url": "https://github.com/MujtabaBhatti09/rn-propy-icons/issues"
+  }
+}

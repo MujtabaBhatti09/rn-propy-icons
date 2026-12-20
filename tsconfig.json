@@ -1,8 +1,19 @@
 {
   "compilerOptions": {
-    "target": "ES2019", "module": "ESNext", "moduleResolution": "Bundler", "lib": ["ES2019"],
-    "jsx": "react-native", "declaration": true, "esModuleInterop": true, "skipLibCheck": true, "strict": true, "noEmit": true,
-    "paths": { "react-native-svg": ["/tmp/claude-1000/-home-ts-projects-Libraries/221dc2bd-811c-494b-992e-1b744656cc1d/scratchpad/deps/node_modules/react-native-svg/src/index.ts"] }
+    "target": "ES2019",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": [
+      "ES2019"
+    ],
+    "jsx": "react-native",
+    "declaration": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true
   },
-  "include": ["src"]
+  "include": [
+    "src"
+  ]
 }

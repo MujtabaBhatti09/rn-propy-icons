@@ -15,7 +15,7 @@ export interface IconProps extends Omit<SvgProps, 'color'> {
    *  - a raw SVG string (`<svg …>`)
    *  - the name of a bundled icon (see `icons`)
    */
-  icon?: SvgComponent | string | IconName;
+  icon?: SvgComponent | IconName | (string & {});
   /** raw path data, e.g. "M0 0L10 10" — drawn in `viewBox` (default "0 0 24 24") */
   path?: string | string[];
   viewBox?: string;

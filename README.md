@@ -51,8 +51,8 @@ Restart Metro with `--reset-cache`.
 import Login from '../../assets/svg/login.svg';
 import { Icon } from 'rn-propy-icons';
 
-<Icon icon={Login} size={24} color="#111" />
-<Icon icon={Login} size={20} stroke="#FF8D28" />     // for outline icons
+<Icon icon={Login} size="24" color="#111" />
+<Icon icon={Login} size="20" stroke="#FF8D28" />     // for outline icons
 ```
 **To make `color` work**, the SVG must use `currentColor`:
 ```xml
@@ -64,7 +64,7 @@ import { Icon } from 'rn-propy-icons';
 ```tsx
 <Icon path="M12 2L2 22h20L12 2z" color="red" />                         // filled
 <Icon path={['M3 12h18', 'M12 3v18']} stroke="#333" strokeWidth={2} />   // stroked, multiple paths
-<Icon path={d} viewBox="0 0 16 16" size={16} />                           // non-24 grid
+<Icon path={d} viewBox="0 0 16 16" size="16" />                           // non-24 grid
 ```
 
 ### 3. Raw SVG string
@@ -75,7 +75,7 @@ import { Icon } from 'rn-propy-icons';
 ### 4. Bundled icons
 ```tsx
 <Icon icon="Bell" color="orange" />
-<Icon icon="MapLeft" size={32} />
+<Icon icon="MapLeft" size="32" />
 ```
 Available names: `Object.keys(icons)`. They include `AR, Arrow, Back, Bell, BoxUnity, CalendarDate, ChatBubble, Chevron, ClockOutline, Clock, Close, Compass, DirectionArrow, Direction, Disclaimer, EyeClose, EyeShow, Filter, Flash, Gallery, Gear, GeoLocation, Globe, Heart, Info, Key, Language, LocationColoredPin, LocationFilled, Location, LogoutOutline, Logout, MailOutline, Mail, Map, MicrophoneMute, Microphone, NavigationArrow, NavigationOutline, Pedesterian, PenOutline, PhoneOutline, Phone, Play, PlusMedical, QR, Refresh, Route, Search, SpeakerMuted, Speaker, Star, Success, SwitchCamera, Ticket, Trash, UserOutlineHalf, VolumeMax, Wallet, Wave`, plus map arrows (`MapLeft, MapRight, MapStraight, MapUTurnLeft, MapFork, …`).
 
